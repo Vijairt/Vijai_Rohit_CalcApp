@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Vijai_Rohit_CalcApp.Pages.MainPage"
+             BackgroundColor="#000000">
+
+    <ContentPage.Resources>
+        <Style TargetType="Button">
+            <Setter Property="FontSize" Value="32" />
+            <Setter Property="FontAttributes" Value="Bold" />
+            <Setter Property="CornerRadius" Value="30" />
+            <Setter Property="BorderWidth" Value="0" />
+            <Setter Property="Margin" Value="6" />
+        </Style>
+    </ContentPage.Resources>
+
+    <Grid BackgroundColor="#000000"
+          RowSpacing="8"
+          ColumnSpacing="8"
+          Padding="12">
+
+        <!-- Row definitions -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+        </Grid.RowDefinitions>
+
+        <!-- 4 columns -->
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Display -->
+        <Label x:Name="Display"
+               Grid.Row="0" Grid.ColumnSpan="4"
+               Text="0"
+               TextColor="White"
+               FontSize="48"
+               HorizontalOptions="End"
+               VerticalOptions="Center"
+               VerticalTextAlignment="Center"
+               Margin="20,0"
+               LineBreakMode="TailTruncation" />
+
+        <!-- Row 1: AC, +/-, %, ÷ -->
+        <Button Text="AC"
+                Grid.Row="1" Grid.Column="0"
+                TextColor="Black" BackgroundColor="#A5A5A5" />
+        <Button Text="+/-"
+                Grid.Row="1" Grid.Column="1"
+                TextColor="Black" BackgroundColor="#A5A5A5" />
+        <Button Text="%"
+                Grid.Row="1" Grid.Column="2"
+                TextColor="Black" BackgroundColor="#A5A5A5" />
+        <Button Text="&#247;"
+                Grid.Row="1" Grid.Column="3"
+                TextColor="White" BackgroundColor="#FF9F0A" />
+
+        <!-- Row 2: 7, 8, 9, × -->
+        <Button Text="7"
+                Grid.Row="2" Grid.Column="0"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="8"
+                Grid.Row="2" Grid.Column="1"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="9"
+                Grid.Row="2" Grid.Column="2"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="&#215;"
+                Grid.Row="2" Grid.Column="3"
+                TextColor="White" BackgroundColor="#FF9F0A" />
+
+        <!-- Row 3: 4, 5, 6, − -->
+        <Button Text="4"
+                Grid.Row="3" Grid.Column="0"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="5"
+                Grid.Row="3" Grid.Column="1"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="6"
+                Grid.Row="3" Grid.Column="2"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="&#8722;"
+                Grid.Row="3" Grid.Column="3"
+                TextColor="White" BackgroundColor="#FF9F0A" />
+
+        <!-- Row 4: 1, 2, 3, + -->
+        <Button Text="1"
+                Grid.Row="4" Grid.Column="0"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="2"
+                Grid.Row="4" Grid.Column="1"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="3"
+                Grid.Row="4" Grid.Column="2"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="+"
+                Grid.Row="4" Grid.Column="3"
+                TextColor="White" BackgroundColor="#FF9F0A" />
+
+        <!-- Row 5: 0, ., = -->
+        <Button Text="0"
+                Grid.Row="5" Grid.Column="0"
+                Grid.ColumnSpan="2"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="."
+                Grid.Row="5" Grid.Column="2"
+                TextColor="White" BackgroundColor="#333333" />
+        <Button Text="="
+                Grid.Row="5" Grid.Column="3"
+                TextColor="White" BackgroundColor="#FF9F0A" />
+    </Grid>
+</ContentPage>
